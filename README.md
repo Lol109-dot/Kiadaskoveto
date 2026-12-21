@@ -52,10 +52,9 @@ Tesztek futtatása:
 bash
 python -m pytest
 
-Készítő
+K
 
-Python beadandó – Eszterházy Károly Katolikus Egyetem.
 
 AI-eszközök
 
-A fejlesztés során ChatGPT segítséget használtam a tervezéshez, a kód elkészítéséhez és a hibakereséshez. A működést tesztekkel és helyi futtatással ellenőriztem.
+A fejlesztés során ChatGPT segítséget használtam a tervezéshez, a hibakereséshez. A működést tesztekkel és helyi futtatással ellenőriztem.
